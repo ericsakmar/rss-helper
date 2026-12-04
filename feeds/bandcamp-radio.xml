@@ -5,8 +5,17 @@
     <link>https://bandcamp.com/radio</link>
     <description>New episodes from Bandcamp Radio</description>
     <atom:link href="https://raw.githubusercontent.com/ericsakmar/rss-helper/main/feeds/bandcamp-radio.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
-    <lastBuildDate>Fri, 04 Dec 2026 09:24:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:06:51 GMT</lastBuildDate>
     <generator>bandcamp-rss</generator>
+    <item>
+      <title>Rosetta — The Metal Show</title>
+      <link>https://bandcamp.com/radio?show=1032</link>
+      <guid isPermaLink="true">https://bandcamp.com/radio?show=1032</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><img src="https://f4.bcbits.com/img/48896636_0.jpg" alt="" /></p>
+<p>Matt Weed and Eric Jernigan send their long-running post-metal band Rosetta off into the sunset with one final album, the deeply moving grief meditation 'Temporal Lapse.'</p>
+<p>Hosted by <a href="https://daily.bandcamp.com/contributors/brad-sanders"_blank">Brad Sanders</a>. Featuring <a href="https://rosettaband.com/album/temporal-lapse-3">Rosetta</a>.</p>]]></description>
+    </item>
     <item>
       <title>Pinch: 20 Years of Tectonic — Bandcamp Electronic</title>
       <link>https://bandcamp.com/radio?show=1030</link>
@@ -449,15 +458,6 @@ Elsewhere there's a Juan Atkins tribute and Emily plays some of her picks from W
       <description><![CDATA[<p><img src="https://f4.bcbits.com/img/46533582_0.jpg" alt="" /></p>
 <p>Guest host Rohan Rakhit chats with Agile Experiments on a new episode of Bandcamp Selects.</p>
 <p></p>]]></description>
-    </item>
-    <item>
-      <title>Surf Music — The Indie Show</title>
-      <link>https://bandcamp.com/radio?show=974</link>
-      <guid isPermaLink="true">https://bandcamp.com/radio?show=974</guid>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><img src="https://f4.bcbits.com/img/46433802_0.jpg" alt="" /></p>
-<p>Eric Penna of psych trio Trabants talks all things surf and instrumental 60s music.</p>
-<p>Hosted by <a href="https://bandcamp.com/marianatimony"_blank">Mariana Timony</a>. Featuring <a href="https://trabants.bandcamp.com/">Trabants</a>.</p>]]></description>
     </item>
   </channel>
 </rss>
