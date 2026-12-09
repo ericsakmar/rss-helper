@@ -5,8 +5,17 @@
     <link>https://bandcamp.com/radio</link>
     <description>New episodes from Bandcamp Radio</description>
     <atom:link href="https://raw.githubusercontent.com/ericsakmar/rss-helper/main/feeds/bandcamp-radio.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
-    <lastBuildDate>Wed, 09 Dec 2026 03:04:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:43:46 GMT</lastBuildDate>
     <generator>bandcamp-rss</generator>
+    <item>
+      <title>Mariana&apos;s Favorite Songs of 2026 — The Indie Show</title>
+      <link>https://bandcamp.com/radio?show=1033</link>
+      <guid isPermaLink="true">https://bandcamp.com/radio?show=1033</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><img src="https://f4.bcbits.com/img/48961900_0.jpg" alt="" /></p>
+<p>Mariana Timony plays her favorite tracks from 2026.</p>
+<p>Hosted by <a href="https://bandcamp.com/marianatimony"_blank">Mariana Timony</a></p>]]></description>
+    </item>
     <item>
       <title>Best of 2026 — Bandcamp Weekly</title>
       <link>https://bandcamp.com/radio?show=1037</link>
@@ -449,15 +458,6 @@ Elsewhere there's a Juan Atkins tribute and Emily plays some of her picks from W
       <description><![CDATA[<p><img src="https://f4.bcbits.com/img/46432717_0.jpg" alt="" /></p>
 <p>Matt Auxier from Abyssal Rift joins the show to talk about the band's second LP of industrial-inflected death/doom, plus his musical past lives in prog, psych, punk, and EBM.</p>
 <p>Hosted by <a href="https://daily.bandcamp.com/contributors/brad-sanders"_blank">Brad Sanders</a>. Featuring <a href="https://abyssalrift-label.bandcamp.com/album/relics-of-great-ash">Abyssal Rift</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Best of the year so far — Bandcamp Electronic</title>
-      <link>https://bandcamp.com/radio?show=982</link>
-      <guid isPermaLink="true">https://bandcamp.com/radio?show=982</guid>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><img src="https://f4.bcbits.com/img/46535032_0.jpg" alt="" /></p>
-<p>Emily Dust selects the best electronic tracks of the year so far plus highlights from some of our guest interviews including Marfox, Karen Nyame KG and Machinedrum</p>
-<p>Hosted by <a href="https://bandcamp.com/emilydust" _ blank">Emily Dust</a>.</p>]]></description>
     </item>
   </channel>
 </rss>
