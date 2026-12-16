@@ -5,8 +5,17 @@
     <link>https://bandcamp.com/radio</link>
     <description>New episodes from Bandcamp Radio</description>
     <atom:link href="https://raw.githubusercontent.com/ericsakmar/rss-helper/main/feeds/bandcamp-radio.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
-    <lastBuildDate>Wed, 16 Dec 2026 10:38:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:37:23 GMT</lastBuildDate>
     <generator>bandcamp-rss</generator>
+    <item>
+      <title>Best of the year — Bandcamp Electronic</title>
+      <link>https://bandcamp.com/radio?show=1031</link>
+      <guid isPermaLink="true">https://bandcamp.com/radio?show=1031</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><img src="https://f4.bcbits.com/img/49245760_0.jpg" alt="" /></p>
+<p>Emily Dust picks some of her favourite releases from an incredible year of music.</p>
+<p></p>]]></description>
+    </item>
     <item>
       <title>Best Of 2026 — The Hip Hop Show</title>
       <link>https://bandcamp.com/radio?show=1034</link>
@@ -449,15 +458,6 @@ Elsewhere there's a Juan Atkins tribute and Emily plays some of her picks from W
       <description><![CDATA[<p><img src="https://f4.bcbits.com/img/46144994_0.jpg" alt="" /></p>
 <p>Ty Segall takes over The Indie Show ahead of the release of "Chrome," playing favorite tracks from artists new and old. Dig it!</p>
 <p>Hosted by <a href="http://tysegall.bandcamp.com/"_blank">Ty Segall</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Ancient Infinity Orchestra — Bandcamp Weekly</title>
-      <link>https://bandcamp.com/radio?show=984</link>
-      <guid isPermaLink="true">https://bandcamp.com/radio?show=984</guid>
-      <pubDate>Mon, 17 Aug 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><img src="https://f4.bcbits.com/img/46534552_0.jpg" alt="" /></p>
-<p>Ancient Infinity Orchestra talk to Tina Edwards about their new album and the Leeds music scene</p>
-<p>Hosted by <a href="https://bandcamp.com/tinaedwards">Tina Edwards</a>.  Featuring <a href=https://ancientinfinityorchestra.bandcamp.com/>Ancient Infinity Orchestra</a></p>]]></description>
     </item>
   </channel>
 </rss>
