@@ -5,8 +5,17 @@
     <link>https://bandcamp.com/radio</link>
     <description>New episodes from Bandcamp Radio</description>
     <atom:link href="https://raw.githubusercontent.com/ericsakmar/rss-helper/main/feeds/bandcamp-radio.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
-    <lastBuildDate>Fri, 18 Dec 2026 11:47:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:08:47 GMT</lastBuildDate>
     <generator>bandcamp-rss</generator>
+    <item>
+      <title>Assumption — The Metal Show</title>
+      <link>https://bandcamp.com/radio?show=1028</link>
+      <guid isPermaLink="true">https://bandcamp.com/radio?show=1028</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><img src="https://f4.bcbits.com/img/48961522_0.jpg" alt="" /></p>
+<p>Our jam-packed Best of 2026 edition of The Metal Show features an interview with Assumption's Giorgio Trombino, plus selections from Brad's favorite albums of the year.</p>
+<p>Hosted by <a href="https://daily.bandcamp.com/contributors/brad-sanders"_blank">Brad Sanders</a>. Featuring <a href="https://20buckspin.bandcamp.com/album/paradox-of-the-arrow">Assumption</a>.</p>]]></description>
+    </item>
     <item>
       <title>Best of the year — Bandcamp Electronic</title>
       <link>https://bandcamp.com/radio?show=1031</link>
@@ -449,15 +458,6 @@ Elsewhere there's a Juan Atkins tribute and Emily plays some of her picks from W
       <description><![CDATA[<p><img src="https://f4.bcbits.com/img/46798003_0.jpg" alt="" /></p>
 <p>Two decades of friendship, one first full-length album: Open Mike Eagle & Kenny Segal's DOOMED! Heartbreak turns into a smooth journey. A multiverse-spanning dark comedy over dusty, jazz-soaked production. A masterpiece.</p>
 <p>Hosted by <a href="https://stoneycreation.bandcamp.com/music"_blank">Stoney Creation</a>. Featuring <a href="https://openmikeeagle.bandcamp.com/album/doomed">Open Mike Eagle & Kenny Segal</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Ty Segall Takeover — The Indie Show</title>
-      <link>https://bandcamp.com/radio?show=975</link>
-      <guid isPermaLink="true">https://bandcamp.com/radio?show=975</guid>
-      <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><img src="https://f4.bcbits.com/img/46144994_0.jpg" alt="" /></p>
-<p>Ty Segall takes over The Indie Show ahead of the release of "Chrome," playing favorite tracks from artists new and old. Dig it!</p>
-<p>Hosted by <a href="http://tysegall.bandcamp.com/"_blank">Ty Segall</a>.</p>]]></description>
     </item>
   </channel>
 </rss>
